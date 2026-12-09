@@ -1,7 +1,7 @@
 from typing import List
 
-from utilities import Point, Segment
-from sweep_naive import Sweep
+from utilities import Segment
+from sweep import Sweep
 
 class SweepManager:
     def __init__(self, all_sets: List[List[Segment]]):
