@@ -36,9 +36,12 @@ class Segment:
     
     # the y-coordinate of the point on the segment whose x-coordinate ..
     #   is given. Segment boundaries are NOT enforced here.
-    def calc(x):
-        return (self.a() * (x + self.b()))
+    def calc(self, x):
+        return (self.a() * x + self.b())
     # def
+
+    def __str__(self):
+        return f"{self.p.x} {self.p.y} {self.q.x} {self.q.y}"
 # class
 
 def is_left_turn(a, b, c): # (Point,Point,Point) -> bool
@@ -79,12 +82,12 @@ def intersection(s1, s2): # (segment,segment) -> Point | None
 
         return Point(x, y)
     else:
-        return None;
+        return None
     #else
 #def
 
 def intersects(s1, s2): # (Segment,Segment) -> bool
-    return not(intersection(s1, s2) is None)
+    return intersection(s1, s2) is not None
 #def
 
 
@@ -117,9 +120,9 @@ class CG24PriorityQueue:
         if l.p != r.p:
             return (l.p > r.p) if self.max1 else (l.p < r.p)
         if l.p2 != r.p2:
-            return (l.p2 > r.p2) if self.max1 else (l.p2 < r.p2)
-        if l.p != r.p:
-            return (l.p3 > r.p3) if self.max1 else (l.p3 < r.p3)
+            return (l.p2 > r.p2) if self.max2 else (l.p2 < r.p2)
+        if l.p3 != r.p3:
+            return (l.p3 > r.p3) if self.max3 else (l.p3 < r.p3)
         return l.pzm < r.pzm;
     # def
     
