@@ -222,5 +222,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-example_input.txt
-example_output.txt
+example_input*.txt
+example_output*.txt
+output.txt
