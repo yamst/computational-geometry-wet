@@ -1,8 +1,8 @@
 from sweep_manager import SweepManager
 from sweep_parser import SweepParser
 
-INPUT_FILE = "example_input3.txt"
-OUTPUT_FILE = "output.txt"
+INPUT_FILE = "example_input.txt"
+OUTPUT_FILE = "example_output.txt"
 
 def main():
     with open(INPUT_FILE, "r") as input:
